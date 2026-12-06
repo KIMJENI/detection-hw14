@@ -1,0 +1,4 @@
+labels,train_boxes,edits,mAP50_last,mAP50_95_last,mAP50_95_best
+A_gt,13,12,0.864,0.64,0.68
+C_light_review,5,4,0.869,0.611,0.684
+B_raw_prelabel,8,0,0.864,0.601,0.68

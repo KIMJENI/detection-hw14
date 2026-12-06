@@ -1,0 +1,125 @@
+{
+ "stats": {
+  "gt": 13,
+  "pred": 8,
+  "accept": 4,
+  "adjust": 1,
+  "relabel": 0,
+  "delete": 3,
+  "add": 8,
+  "touched": 12,
+  "review_ratio_vs_final": 0.9230769230769231,
+  "accept_rate_of_pred": 0.5
+ },
+ "per_image": [
+  {
+   "image": "000000000009",
+   "n_gt": 8,
+   "n_pred": 4,
+   "actions": [
+    [
+     "delete",
+     "broccoli",
+     0.7665895223617554
+    ],
+    [
+     "accept",
+     "bowl",
+     0.947
+    ],
+    [
+     "adjust",
+     "broccoli",
+     0.535
+    ],
+    [
+     "delete",
+     "broccoli",
+     0.3369169235229492
+    ],
+    [
+     "add",
+     "bowl",
+     null
+    ],
+    [
+     "add",
+     "bowl",
+     null
+    ],
+    [
+     "add",
+     "orange",
+     null
+    ],
+    [
+     "add",
+     "orange",
+     null
+    ],
+    [
+     "add",
+     "orange",
+     null
+    ],
+    [
+     "add",
+     "orange",
+     null
+    ]
+   ]
+  },
+  {
+   "image": "000000000025",
+   "n_gt": 2,
+   "n_pred": 2,
+   "actions": [
+    [
+     "accept",
+     "giraffe",
+     0.94
+    ],
+    [
+     "delete",
+     "giraffe",
+     0.528367817401886
+    ],
+    [
+     "add",
+     "giraffe",
+     null
+    ]
+   ]
+  },
+  {
+   "image": "000000000030",
+   "n_gt": 2,
+   "n_pred": 1,
+   "actions": [
+    [
+     "accept",
+     "vase",
+     0.929
+    ],
+    [
+     "add",
+     "potted plant",
+     null
+    ]
+   ]
+  },
+  {
+   "image": "000000000034",
+   "n_gt": 1,
+   "n_pred": 1,
+   "actions": [
+    [
+     "accept",
+     "zebra",
+     0.964
+    ]
+   ]
+  }
+ ],
+ "conf": 0.25
+}

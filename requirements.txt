@@ -1,0 +1,10 @@
+ultralytics==8.4.228
+torch>=2.14
+torchvision
+pycocotools
+onnxruntime
+pandas
+PyYAML
+git+https://github.com/ultralytics/CLIP.git
+ftfy
+# 노트북 전용: transformers rfdetr supervision
